@@ -108,3 +108,13 @@
     insteadOf = gls
 [url "git@gitlab.com:feng-yj/"]
     insteadOf = glme:
+
+# include config files and apply it conditionally based on certain criteria.
+# refer to https://git-scm.com/docs/git-config#_conditional_includes
+# note: the included config file does not exist, it will be ignored.
+
+# Specify conditional includes based on remote URLs
+[includeIf "hasconfig:remote.*.url:https://github.com/**"]
+    path = ~/.github.gitconfig
+[includeIf "hasconfig:remote.*.url:git@github.com:**"]
+    path = ~/.github.gitconfig
