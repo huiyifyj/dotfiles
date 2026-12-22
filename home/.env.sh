@@ -48,6 +48,13 @@ export NVM_DIR="$HOME/.nvm"
 # Load nvm bash_completion for bash
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"
 
+# Fast Node Manager (fnm)
+# https://github.com/Schniz/fnm#shell-setup
+if command -v fnm >/dev/null 2>&1; then
+    eval "$(fnm env --use-on-cd)"
+    eval "$(fnm completions)"
+fi
+
 # Rust custom installation directory
 # Refer to https://github.com/rust-lang/rustup.rs/issues/618
 RUSTUP_HOME=$HOME/.rust/rustup
