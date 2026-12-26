@@ -114,7 +114,13 @@
 # note: the included config file does not exist, it will be ignored.
 
 # Specify conditional includes based on remote URLs
+# GitHub
 [includeIf "hasconfig:remote.*.url:https://github.com/**"]
     path = ~/.github.gitconfig
 [includeIf "hasconfig:remote.*.url:git@github.com:*/**"]
     path = ~/.github.gitconfig
+# GitLab
+[includeIf "hasconfig:remote.*.url:https://gitlab.com/**"]
+    path = ~/.gitlab.gitconfig
+[includeIf "hasconfig:remote.*.url:git@gitlab.com:*/**"]
+    path = ~/.gitlab.gitconfig
