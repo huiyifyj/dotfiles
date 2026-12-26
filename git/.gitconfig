@@ -116,5 +116,5 @@
 # Specify conditional includes based on remote URLs
 [includeIf "hasconfig:remote.*.url:https://github.com/**"]
     path = ~/.github.gitconfig
-[includeIf "hasconfig:remote.*.url:git@github.com:**"]
+[includeIf "hasconfig:remote.*.url:git@github.com:*/**"]
     path = ~/.github.gitconfig
